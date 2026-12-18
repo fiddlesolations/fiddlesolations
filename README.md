@@ -1,7 +1,7 @@
 <table align="center"> <tr> <td width="580">
     
 <p align="center">
-    <img src="https://i.pinimg.com/1200x/45/b4/d3/45b4d3b026e6aa7d9096cc9e33a4a4f0.jpg" >
+    <img src="https://i.pinimg.com/1200x/7b/c1/74/7bc174d7a42ba3482c784dd4bdcfcc0c.jpg" >
 <hr>
     
 **<p align="center">**
@@ -30,5 +30,5 @@ if you know me, consider us accquaintences unless stated otherwise <br>
 
 <hr>
 <p align="center">
-    <img src="https://i.pinimg.com/1200x/7b/c1/74/7bc174d7a42ba3482c784dd4bdcfcc0c.jpg" >
+    <img src="https://i.pinimg.com/1200x/45/b4/d3/45b4d3b026e6aa7d9096cc9e33a4a4f0.jpg" >
 </td> </tr> </table>
